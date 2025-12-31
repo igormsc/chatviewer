@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{.Title}}</title>
+    <script src="static/marked.min.js"></script>
+    <link rel="stylesheet" href="static/csds.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <h1>{{.Title}}</h1>
+                <div class="stats">
+                    <span id="total-convs">{{.TotalConvs}}</span> conversations loaded • Updated {{.LastUpdated}}
+                </div>
+            </div>
+
+            <div class="conversation-list" id="conversation-list">
+                <div class="loading">
+                    <div class="spinner"></div>
+                    <p>Loading conversations...</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="conversation-header" id="empty-state-header">
+                <div class="empty-state" id="empty-state">
+                    <h3>Select a Conversation</h3>
+                    <p>Choose a conversation from the left sidebar to view its contents.</p>
+                </div>
+            </div>
+
+            <div class="conversation-header" id="conversation-header" style="display: none;"></div>
+
+            <div class="messages-container" id="messages-container"></div>
+        </div>
+
+        <script src="static/csds.js"></script>
+    </div>
+</body>
+
+</html>
